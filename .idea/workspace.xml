@@ -4,19 +4,57 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3a4a752f-8a01-49d0-8027-944a712c95cc" name="Changes" comment="" />
+    <list default="true" id="3a4a752f-8a01-49d0-8027-944a712c95cc" name="Changes" comment="HW14">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/skypro/shop/exam/controller/ExamController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/skypro/shop/exam/controller/JavaQuestionController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/skypro/shop/exam/exception/QuestionAlreadyAddedException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/skypro/shop/exam/exception/QuestionNotFoundException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/skypro/shop/exam/exception/QuestionsAmountException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/skypro/shop/exam/exception/QuestionsEmptyException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/skypro/shop/exam/model/Question.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/skypro/shop/exam/service/ExaminerService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/skypro/shop/exam/service/ExaminerServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/skypro/shop/exam/service/JavaQuestionService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/skypro/shop/exam/service/QuestionService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/skypro/shop/exam/service/ExaminerServiceImplTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/skypro/shop/exam/service/JavaQuestionServiceTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="MavenImportPreferences">
-    <option name="generalSettings">
-      <MavenGeneralSettings>
-        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
-      </MavenGeneralSettings>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
     </option>
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "AnastasiaMalew"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/AnastasiaMalew/HW14.git",
+    "accountId": "67f00402-c929-4257-90a4-1987f44fc6da"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 1
 }]]></component>
@@ -27,12 +65,25 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.ExamApplication.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "HW14",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/Users/anastasiamalevanaa/Downloads/exam"
+    "last_opened_file_path": "/Users/anastasiamalevanaa/Downloads/exam",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "MavenSettings"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/.idea" />
+    </key>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="3a4a752f-8a01-49d0-8027-944a712c95cc" name="Changes" comment="" />
@@ -41,6 +92,19 @@
       <option name="presentableId" value="Default" />
       <updated>1797872599648</updated>
     </task>
+    <task id="LOCAL-00001" summary="HW14">
+      <option name="closed" value="true" />
+      <created>1797873528407</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797873528407</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="HW14" />
+    <option name="LAST_COMMIT_MESSAGE" value="HW14" />
   </component>
 </project>
